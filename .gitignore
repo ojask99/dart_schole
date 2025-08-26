@@ -1,0 +1,5 @@
+*.env
+__pycache__
+*.json
+!doc_embed_dict.json
+kahn.*
